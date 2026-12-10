@@ -3,6 +3,9 @@ import xml.etree.ElementTree as ET
 
 BASE = "https://epgshare01.online/epgshare01/epg_ripper_{}.xml.gz"
 
+# Fonti diverse da epgshare01
+SOURCES = {"OPENUK": "https://www.open-epg.com/files/unitedkingdom.xml.gz"}
+
 # (id nella lista, nome, file EPG, id originale)
 CHANNELS = [
     ('rai-1.it', 'RAI 1', 'IT1', 'Rai.1.HD..101.it'),
@@ -64,8 +67,15 @@ CHANNELS = [
     ('bein-sports-3.be', 'beIN Sports 3', 'BEIN1', ''),
 ]
 
+# Fonti di riserva per i canali non trovati nella principale
+EXTRA = {"UK1": "OPENUK", "HR1 RS1": "SPORTKLUB1", "TR1": "TR3"}
+CHANNELS = [(m, n, f"{c} {EXTRA.get(c, '')}".strip(), o) for m, n, c, o in CHANNELS]
+
 # Nomi alternativi: aggiungi qui i canali che finiscono in report.txt
 ALIASES = {
+    "polsat-sport-1.pl": ["Polsat Sport", "Polsat Sport HD"],
+    "polsat-sport-2.pl": ["Polsat Sport Extra"],
+    "magenta-sport-1.de": ["MagentaSport 1", "MagentaSport"],
     "rai-sport-plus.it": ["Rai Sport", "Rai Sport HD"],
     "sky-sports-plus.uk": ["Sky Sports Plus", "Sky Sports+"],
     "sky-sports-action.uk": ["Sky Sports Action HD"],
@@ -84,13 +94,17 @@ def id_name(cid):
     return re.sub(r"\.[a-z]{2}\d?$", "", cid)
 
 def load(code):
-    req = urllib.request.Request(BASE.format(code), headers={"User-Agent": "Mozilla/5.0"})
-    data = gzip.decompress(urllib.request.urlopen(req, timeout=180).read())
+    req = urllib.request.Request(SOURCES.get(code) or BASE.format(code), headers={"User-Agent": "Mozilla/5.0"})
+    data = urllib.request.urlopen(req, timeout=180).read()
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
     return ET.fromstring(data)
 
 def main():
-    found, programmes = {}, []
-    for code in sorted({c for ch in CHANNELS for c in ch[2].split()}):
+    found, programmes, hints = {}, [], {}
+    for code in list(dict.fromkeys(
+        [c for ch in CHANNELS for c in ch[2].split() if c not in EXTRA.values()]
+        + [c for v in EXTRA.values() for c in v.split()])):
         try:
             root = load(code)
         except Exception as e:
@@ -112,6 +126,10 @@ def main():
             src = old if old in progs else None
             for n in [name, id_name(old)] + ALIASES.get(my, []):
                 src = src or (index.get(norm(n)) if n else None)
+            if not src:
+                key = norm(name)[:6]
+                hints.setdefault(my, set()).update(
+                    cid for n, cid in index.items() if key in n)
             if src:
                 found[my] = (name, src)
                 for p in progs[src]:
@@ -133,10 +151,12 @@ def main():
     with open("report.txt", "w", encoding="utf-8") as f:
         f.write(f"Con guida: {len(found)}/{len(CHANNELS)}\n\nSENZA GUIDA:\n")
         f.writelines(f"- {n} ({c})\n" for m, n, c, _ in CHANNELS if m not in found)
+        f.write("\nPOSSIBILI CANDIDATI:\n")
+        f.writelines(f"- {n}: {', '.join(sorted(hints.get(m, []))[:12]) or 'nessuno'}\n"
+                     for m, n, _, _ in CHANNELS if m not in found)
         f.write("\nABBINAMENTI:\n")
         f.writelines(f"- {n} <- {s}\n" for n, s in found.values())
     print(open("report.txt", encoding="utf-8").read())
 
 if __name__ == "__main__":
     main()
-  
