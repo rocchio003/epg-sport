@@ -1,0 +1,62 @@
+Con guida: 45/57
+
+SENZA GUIDA:
+- Sky Sports Cricket (UK1)
+- Sky Sports Main Event (UK1)
+- Sky Sports Action (UK1)
+- Sky Sports Premier League (UK1)
+- Sky Sports+ (UK1)
+- Magenta Sport 1 (DE1)
+- Polsat Sport 1 (PL1)
+- Polsat Sport 2 (PL1)
+- TV100 (TR1)
+- SportKlub 1 (HR1 RS1)
+- beIN Sports 2 (BEIN1)
+- beIN Sports 3 (BEIN1)
+
+ABBINAMENTI:
+- ESPN Premium <- Canal.ESPN.(Argentina).ar
+- TyC Sports <- Canal.TyC.Sports.ar
+- ORF 1 <- ORF.1.at
+- MAX Sport 1 <- MAX.Sport.1.bg
+- TSN 1 <- TSN.1.ca2
+- TSN 2 <- TSN.2.ca2
+- TSN 3 <- TSN.3.HD.ca2
+- SRF 2 <- SRF.zwei.ch
+- DAZN Deutsch <- DAZN.de
+- Sky Sport Bundesliga UHD <- Sky.Sport.Bundesliga.UHD.de
+- Sky Sport Top Event <- Sky.Sport.Top.Event.de
+- Sky Sport Bundesliga 1 <- Sky.Sport.Bundesliga.1.de
+- DR 1 <- DR1.dk
+- TV3 Sport <- TV3.SPORT.dk
+- TV2 Sport <- TV.2.Sport.dk
+- TV3+ <- TV3+.dk
+- Arena Sport 4 <- Arena.Sport.4.HD.hr
+- Premier Sports 1 ROI <- Premier.Sports.1.HD.ie
+- RAI 1 <- Rai.1.HD..101.it
+- RAI Sport+ <- RAI.Sport...227.it
+- Sky Sport Calcio <- Sky.Sport.Calcio.it
+- Sky Sport Arena <- Sky.Sport.Arena.it
+- Sky Sport F1 <- Sky.Sport.F1.it
+- Sky Sport Nba <- Sky.Sport.NBA.it
+- Sky Sport Max <- Sky.Sport.Max.it
+- Sky Sport Uno <- Sky.Sport.Uno.it
+- Sky Sport MIX <- Sky.Sport.Mix.it
+- DAZN Italia <- DAZN.1.it.it
+- CANAL+ Sport 3 <- CANAL+.Sport.3.HD.pl
+- TVP Sport <- TVP.Sport.HD.pl
+- Canal 11 <- Canal.11.HD.pt
+- DAZN Portugal <- DAZN.1.pt
+- Sport TV1 <- SPORT.TV1.HD.pt
+- Sport TV2 <- SPORT.TV2.HD.pt
+- Sport TV3 <- SPORT.TV3.HD.pt
+- Arena Premium 2 <- Arena.Premium.2.HD.(RS).rs
+- S Sport <- SSport.tr
+- S Sport 2 <- SSport.2.tr
+- Sky Sports Football <- Sky.Sports.Football.HD.uk
+- Premier Sports 2 <- Premier.Sports.2.HD.uk
+- Premier Sports 1 <- Premier.Sports.1.HD.uk
+- TNT Sports 1 <- TNT.Sports.1.HD.uk
+- TNT Sports 2 <- TNT.Sports.2.HD.uk
+- TNT Sports 3 <- TNT.Sports.3.HD.uk
+- TNT Sports 4 <- TNT.Sports.4.HD.uk
