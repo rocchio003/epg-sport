@@ -45,7 +45,7 @@ ABBINAMENTI:
 - TV2 Sport <- TV.2.Sport.dk
 - TV3+ <- TV3+.dk
 - CANAL+ Sport 3 <- CANAL+.Sport.3.HD.pl
-- Polsat Sport 1 <- Polsat.Sport.pl
+- Polsat Sport 1 <- Polsat.Sport.HD.pl
 - Polsat Sport 2 <- Polsat.Sport.Extra.HD.pl
 - TVP Sport <- TVP.Sport.HD.pl
 - S Sport <- SSport.tr
@@ -56,7 +56,7 @@ ABBINAMENTI:
 - Arena Sport 4 <- Arena.Sport.4.HD.hr
 - Arena Premium 2 <- Arena.Premium.2.HD.(RS).rs
 - TSN 1 <- TSN.1.ca2
-- TSN 2 <- TSN.2.ca2
+- TSN 2 <- TSN.2.HD.ca2
 - TSN 3 <- TSN.3.HD.ca2
 - ESPN Premium <- Canal.ESPN.(Argentina).ar
 - TyC Sports <- Canal.TyC.Sports.ar
