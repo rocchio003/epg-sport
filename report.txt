@@ -56,7 +56,7 @@ ABBINAMENTI:
 - Arena Sport 4 <- Arena.Sport.4.HD.hr
 - Arena Premium 2 <- Arena.Premium.2.HD.(RS).rs
 - TSN 1 <- TSN.1.ca2
-- TSN 2 <- TSN.2.HD.ca2
+- TSN 2 <- TSN.2.ca2
 - TSN 3 <- TSN.3.HD.ca2
 - ESPN Premium <- Canal.ESPN.(Argentina).ar
 - TyC Sports <- Canal.TyC.Sports.ar
