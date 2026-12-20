@@ -46,7 +46,7 @@ ABBINAMENTI:
 - TV3+ <- TV3+.dk
 - CANAL+ Sport 3 <- CANAL+.Sport.3.HD.pl
 - Polsat Sport 1 <- Polsat.Sport.HD.pl
-- Polsat Sport 2 <- Polsat.Sport.Extra.HD.pl
+- Polsat Sport 2 <- Polsat.Sport.Extra.pl
 - TVP Sport <- TVP.Sport.HD.pl
 - S Sport <- SSport.tr
 - S Sport 2 <- SSport.2.tr
