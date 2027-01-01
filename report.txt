@@ -1,13 +1,15 @@
-Con guida: 53/57
+Con guida: 52/57
 
 SENZA GUIDA:
 - Magenta Sport 1 (DE1)
+- MAX Sport 1 (BG1)
 - SportKlub 1 (HR1 RS1 SPORTKLUB1)
 - beIN Sports 2 (BEIN1)
 - beIN Sports 3 (BEIN1)
 
 POSSIBILI CANDIDATI:
 - Magenta Sport 1: nessuno
+- MAX Sport 1: nessuno
 - SportKlub 1: nessuno
 - beIN Sports 2: NEW_beIN-SPORTS-MAX-05_AR.bein, NEW_beIN-SPORTS-MAX-06_AR.bein, beIN_SPORTS1_DIGITAL_Mono_AR.bein, beIN_SPORTS1_DIGITAL_Mono_EN.bein, beIN_SPORTS1_ENGLISH_Digital_Mono_AR.bein, beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein, beIN_SPORTS1_FRENCH_Digital_Mono_AR.bein, beIN_SPORTS1_FRENCH_Digital_Mono_EN.bein, beIN_SPORTS2_DIGITAL_Mono_AR.bein, beIN_SPORTS2_DIGITAL_Mono_EN.bein, beIN_SPORTS2_ENGLISH_Digital_Mono_AR.bein, beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein
 - beIN Sports 3: NEW_beIN-SPORTS-MAX-05_AR.bein, NEW_beIN-SPORTS-MAX-06_AR.bein, beIN_SPORTS1_DIGITAL_Mono_AR.bein, beIN_SPORTS1_DIGITAL_Mono_EN.bein, beIN_SPORTS1_ENGLISH_Digital_Mono_AR.bein, beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein, beIN_SPORTS1_FRENCH_Digital_Mono_AR.bein, beIN_SPORTS1_FRENCH_Digital_Mono_EN.bein, beIN_SPORTS2_DIGITAL_Mono_AR.bein, beIN_SPORTS2_DIGITAL_Mono_EN.bein, beIN_SPORTS2_ENGLISH_Digital_Mono_AR.bein, beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein
@@ -45,14 +47,13 @@ ABBINAMENTI:
 - TV2 Sport <- TV.2.Sport.dk
 - TV3+ <- TV3+.dk
 - CANAL+ Sport 3 <- CANAL+.Sport.3.HD.pl
-- Polsat Sport 1 <- Polsat.Sport.pl
+- Polsat Sport 1 <- Polsat.Sport.HD.pl
 - Polsat Sport 2 <- Polsat.Sport.Extra.HD.pl
 - TVP Sport <- TVP.Sport.HD.pl
 - S Sport <- SSport.tr
 - S Sport 2 <- SSport.2.tr
 - SRF 2 <- SRF.zwei.ch
 - ORF 1 <- ORF.1.at
-- MAX Sport 1 <- MAX.Sport.1.bg
 - Arena Sport 4 <- Arena.Sport.4.HD.hr
 - Arena Premium 2 <- Arena.Premium.2.HD.(RS).rs
 - TSN 1 <- TSN.1.ca2
